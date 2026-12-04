@@ -25,7 +25,7 @@ Student projects will focus in two specific domains: (1) digital evolutionary bi
 
 ### Application window:
 
-* November 30th, 2026 -- February 1st, 2027
+* December 4th, 2026 -- February 1st, 2027
 
 ### Eligibility requirements
 
