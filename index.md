@@ -16,7 +16,7 @@ Student projects will focus in two specific domains: (1) digital evolutionary bi
 
 ## Program Overview
 
-* Ten week program: **May 2026 - July 2026**
+* Ten week program: **May 31, 2026 - August 6, 2026**
 * Stipend: **$7,000 per student**
 * Travel reimbursement up to **$600** per student
 * Free housing: [Allendale Valley Campus](https://www.gvsu.edu/housing/housing-styles-44)
